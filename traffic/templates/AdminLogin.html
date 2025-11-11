@@ -1,0 +1,164 @@
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<title>Cellular Traffic Prediction</title>
+<meta name="keywords" content="" />
+<meta name="Premium Series" content="" />
+<link rel="stylesheet" href="{{ url_for('static', filename='default.css') }}">
+<script language="javascript">
+	function validate(formObj)
+	{
+	if(formObj.t1.value.length==0)
+	{
+	alert("Please Enter username");
+	formObj.t1.focus();
+	return false;
+	}
+	if(formObj.t2.value.length==0)
+	{
+	alert("Please Enter password");
+	formObj.t2.focus();
+	return false;
+	}
+	formObj.actionUpdateData.value="update";
+	return true;
+	}
+	</script>
+<style>
+body {
+  background-image: url("{{ url_for('static', filename='images/login.png') }}");
+  background-size: cover; /* Important: Cover the whole screen */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* Optional: background stays while scrolling */
+}
+
+/* Menu Styling */
+#menu {
+  background-color: rgba(0, 0, 0, 0.5); /* semi-transparent black background */
+  padding: 10px 0;
+  text-align: center;
+}
+#main {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+#main li {
+  display: inline-block;
+  margin: 0 20px;
+}
+#main li a {
+  color: white;
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: bold;
+}
+#main li a:hover {
+  color: #00ffff; /* Light blue on hover */
+}
+.login-container {
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 40px;
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+    text-align: center;
+}
+.login-container h1 {
+    color: white;
+    margin-bottom: 20px;
+}
+.login-container input[type="text"], 
+.login-container input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: none;
+}
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.login-container button:hover {
+    background-color: #0056b3;
+}
+
+    
+</style>
+</head>
+<body>
+<!-- start header -->
+<div id="header">
+	<div id="logo">
+		<h2><span><center><br/><font size="4" color="white">Streamlined Cellular Traffic Forecasting Through Machine Learning and Data Compression
+</font>
+</center></span></h2>
+		
+	</div>
+	<div id="menu">
+        <ul id="main">
+            <li class="{{ 'current_page_item' if request.endpoint == 'index' or request.endpoint == 'index1' }}">
+                <a href="{{ url_for('index') }}">Home</a>
+            </li>
+            <li class="{{ 'current_page_item' if request.endpoint == 'AdminLogin' }}">
+                <a href="{{ url_for('AdminLogin') }}">Admin Login</a>
+            </li>
+            <li class="{{ 'current_page_item' if request.endpoint == 'about' }}">
+                <a href="{{ url_for('About') }}">About Us</a>
+            </li>
+            <li class="{{ 'current_page_item' if request.endpoint == 'contact' }}">
+                <a href="{{ url_for('contact') }}">Contact Us</a>
+            </li>
+        </ul>
+    </div>
+	
+</div>	 
+	<form name ="f1" method="post" action="/AdminLoginAction" onsubmit="return validate(this);">
+			<br/><br/>
+			<div class="login-container"><center><h1>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<font size="4" color="white">Admin Login Screen<h1></div>
+			<br/>
+		
+			
+		<center><font face="verdana" color="blue">{{ msg|safe }}</center></font>
+	
+		
+			<table align="center">
+<tr><td><font size="3" color="white"><b>Username</b></td><td><input type="text" name="t1" size="20"/></td></tr>
+<tr><td><font size="3" color="white"><b>Password</b></td><td><input type="password" name="t2" size="20"/></td></tr>
+
+</td></tr>
+
+</td></tr>
+<tr><td></td><td><input type="submit" value="Login"></td>
+</td></tr></table>
+</form>
+			</table>
+			</center><br /><div class="post">
+				
+				<div class="entry">
+					
+				</div>
+			</div>
+		</div>
+		<!-- end content -->
+		<!-- start sidebars -->
+		
+		<!-- end sidebars -->
+		<div style="clear: both;">&nbsp;</div>
+	</div>
+	<!-- end page -->
+</div>
+</body>
+</html>
+
+

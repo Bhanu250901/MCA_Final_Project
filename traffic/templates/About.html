@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Us - Cellular Traffic Prediction</title>
+  <style>
+    body {
+  background-image: url("{{ url_for('static', filename='images/contact.png') }}");
+  background-size: cover; /* Cover full screen */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+    }
+    .container {
+      background: white;
+      padding: 30px;
+      max-width: 800px;
+      margin: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+    }
+    #menu {
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 15px 0;
+            text-align: center;
+            width: 100%;
+        }
+        #main {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        #main li {
+            display: inline-block;
+            margin: 0 20px;
+        }
+        #main li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            transition: color 0.3s;
+            padding: 5px 10px;
+        }
+        #main li a:hover {
+            color: #00ffff;
+            text-decoration: underline;
+        }
+        .current_page_item a {
+            border-bottom: 2px solid #00ffff;
+        }
+  </style>
+</head>
+<body>
+ <!-- Navigation Menu -->
+ <div id="menu">
+  <ul id="main">
+      <li class="{{ 'current_page_item' if request.endpoint == 'index' or request.endpoint == 'index1' }}">
+          <a href="{{ url_for('index') }}">Home</a>
+      </li>
+      <li class="{{ 'current_page_item' if request.endpoint == 'AdminLogin' }}">
+          <a href="{{ url_for('AdminLogin') }}">Admin Login</a>
+      </li>
+    
+      <li class="{{ 'current_page_item' if request.endpoint == 'contact' }}">
+          <a href="{{ url_for('contact') }}">Contact Us</a>
+      </li>
+  </ul>
+</div>
+<div class="container">
+  <h1>About Us</h1>
+  <p>We are a team passionate about predicting cellular network traffic using advanced machine learning and data compression techniques. Our goal is to optimize network performance and empower the next generation of mobile connectivity.</p>
+  <p>Our mission is to innovate, simplify, and lead in the field of data-driven network management.</p>
+</div>
+
+</body>
+</html>

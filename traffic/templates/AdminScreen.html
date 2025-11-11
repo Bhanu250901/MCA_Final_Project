@@ -1,0 +1,99 @@
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<title>Cellular Traffic Prediction</title>
+<meta name="keywords" content="" />
+<meta name="Premium Series" content="" />
+<link rel="stylesheet" href="{{ url_for('static', filename='default.css') }}">
+<style>
+body {
+  background-image: url("{{ url_for('static', filename='images/login.png') }}");
+  background-size: cover; /* Important: Cover the whole screen */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* Optional: background stays while scrolling */
+}
+
+/* Menu Styling */
+#menu {
+  background-color: rgba(0, 0, 0, 0.5); /* semi-transparent black background */
+  padding: 10px 0;
+  text-align: center;
+}
+#main {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+#main li {
+  display: inline-block;
+  margin: 0 20px;
+}
+#main li a {
+  color: white;
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: bold;
+}
+#main li a:hover {
+  color: #00ffff; /* Light blue on hover */
+}
+</style>
+</head>
+<body>
+<!-- start header -->
+<div id="header">
+	<div id="logo">
+		<h2><span><center><br/><font size="4" color="white">Streamlined Cellular Traffic Forecasting Through Machine Learning and Data Compression
+</font>
+</center></span></h2>
+		
+	</div>
+	<div id="menu">
+		<ul id="main">
+			<li class="current_page_item">
+    <a href="{{ url_for('predictView') }}">
+        <font size="4" color="white">Cellular Traffic Prediction</font>
+    </a>
+</li><td></td>
+			<li><a href="index"><font size="4" color="white">Logout</a></li><td></td>
+			<td></td>		
+     
+		</ul>
+		
+	</div>
+	
+</div>
+<div id="wrapper">
+	<!-- start page -->
+	
+			<br/><br/>
+
+			<center><font face="verdana" color="white"> {{ msg|safe}} </center></font>
+		
+		<center>
+		
+			<table align="center">
+			<tr>
+			<h3>
+			</p></h3>
+			</table>
+			</center><br /><div class="post">
+				
+				<div class="entry">
+					
+				</div>
+			</div>
+		</div>
+		<!-- end content -->
+		<!-- start sidebars -->
+		
+		<!-- end sidebars -->
+		<div style="clear: both;">&nbsp;</div>
+	</div>
+	<!-- end page -->
+</div>
+</body>
+</html>
+
+
